@@ -2,12 +2,12 @@
 
 Filipino (Tagalog) language support for popular JavaScript tools that do not include it yet.
 
-| Tool                                                                 | What becomes Filipino    | Example                                              |
-| -------------------------------------------------------------------- | ------------------------ | ---------------------------------------------------- |
-| [date-fns](https://date-fns.org)                                     | Dates and time distances | `Linggo, Disyembre 27, 2026`                         |
-| [Zod 4](https://zod.dev)                                             | Form and data errors     | `Masyadong maikli: dapat hindi bababa sa 8 karakter` |
-| [cRonstrue](https://github.com/bradymholt/cRonstrue)                 | Schedule descriptions    | `Sa ganap na 09:00 AM, mula Lunes hanggang Biyernes` |
-| [humanize-duration](https://github.com/EvanHahn/HumanizeDuration.js) | Time units               | `1 araw, 3 oras, 2 minuto`                           |
+| Tool                                                                 | What becomes Filipino    | Example                                                |
+| -------------------------------------------------------------------- | ------------------------ | ------------------------------------------------------ |
+| [date-fns](https://date-fns.org)                                     | Dates and time distances | `Linggo, Disyembre 27, 2026`                           |
+| [Zod 4](https://zod.dev)                                             | Form and data errors     | `Masyadong maikli: dapat hindi bababa sa 8 characters` |
+| [cRonstrue](https://github.com/bradymholt/cRonstrue)                 | Schedule descriptions    | `09:00 AM, mula Lunes hanggang Biyernes`               |
+| [humanize-duration](https://github.com/EvanHahn/HumanizeDuration.js) | Time units               | `1 araw, 3 oras, 2 minuto`                             |
 
 ## Install
 
@@ -38,7 +38,7 @@ import { addFilipino } from "filipino-locales/cronstrue";
 
 addFilipino(cronstrue);
 cronstrue.toString("*/5 * * * *", { locale: "fil" });
-// Bawat 5 minuto
+// Kada 5 minuto
 ```
 
 ```js
@@ -51,7 +51,7 @@ humanizeDuration(97320000, { language: "fil", languages: { fil } });
 
 ## Status
 
-This is an early version. The first wording was drafted with an AI assistant, so corrections from Filipino speakers are very welcome. Please [open an issue](https://github.com/midnightcake/filipino-locales/issues) with the phrase, what sounds wrong, and what you would say instead.
+This is an early version. The wording was drafted with an AI assistant and revised after reading how Filipinos write in public Reddit threads. It favors everyday Filipino over formal Filipino. It can still be wrong, so corrections from Filipino speakers are very welcome. Please [open an issue](https://github.com/midnightcake/filipino-locales/issues) with the phrase, what sounds wrong, and what you would say instead.
 
 ## Develop
 
