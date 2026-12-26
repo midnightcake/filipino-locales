@@ -1,0 +1,42 @@
+{
+  "name": "filipino-locales",
+  "version": "0.1.0",
+  "description": "Filipino (Tagalog) language support for date-fns, Zod, cRonstrue and humanize-duration",
+  "keywords": [
+    "filipino",
+    "tagalog",
+    "philippines",
+    "locale",
+    "i18n",
+    "date-fns",
+    "zod",
+    "cronstrue",
+    "humanize-duration"
+  ],
+  "license": "MIT",
+  "author": "Juliet Daphne Tariman (https://github.com/midnightcake)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/midnightcake/filipino-locales.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./date-fns": "./src/date-fns.js",
+    "./zod": "./src/zod.js",
+    "./cronstrue": "./src/cronstrue.js",
+    "./humanize-duration": "./src/humanize-duration.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "cronstrue": "^3.71.0",
+    "date-fns": "^4.4.0",
+    "humanize-duration": "^3.36.1",
+    "zod": "^4.6.7"
+  }
+}
